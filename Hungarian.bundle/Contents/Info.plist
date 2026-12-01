@@ -16,45 +16,45 @@
 	<string>3.4</string>
 	<key>CSResourcesFileMapped</key>
 	<true/>
-	<key>KLInfo_Hungarian</key>
+	<key>KLInfo_HungarianKbd</key>
 	<dict>
 		<key>TISInputSourceID</key>
-		<string>com.datarose.keyboardlayout.hungarian.default</string>
+		<string>com.datarose.keyboardlayout.hungarian.hungariankbd</string>
 		<key>TISIntendedLanguage</key>
 		<string>hu</string>
 	</dict>
-	<key>KLInfo_HungarianI0</key>
+	<key>KLInfo_HungarianKbdI0</key>
 	<dict>
 		<key>TISInputSourceID</key>
-		<string>com.datarose.keyboardlayout.hungarian.i0</string>
+		<string>com.datarose.keyboardlayout.hungarian.hungariankbdi0</string>
 		<key>TISIntendedLanguage</key>
 		<string>hu</string>
 	</dict>
-	<key>KLInfo_HungarianPC</key>
+	<key>KLInfo_HungarianKbdPC</key>
 	<dict>
 		<key>TISInputSourceID</key>
-		<string>com.datarose.keyboardlayout.hungarian.pc</string>
+		<string>com.datarose.keyboardlayout.hungarian.hungariankbdpc</string>
 		<key>TISIntendedLanguage</key>
 		<string>hu</string>
 	</dict>
-	<key>KLInfo_HungarianPCI0</key>
+	<key>KLInfo_HungarianKbdPCI0</key>
 	<dict>
 		<key>TISInputSourceID</key>
-		<string>com.datarose.keyboardlayout.hungarian.pc-i0</string>
+		<string>com.datarose.keyboardlayout.hungarian.hungariankbdpci0</string>
 		<key>TISIntendedLanguage</key>
 		<string>hu</string>
 	</dict>
-	<key>KLInfo_HungarianTY</key>
+	<key>KLInfo_HungarianKbdTY</key>
 	<dict>
 		<key>TISInputSourceID</key>
-		<string>com.datarose.keyboardlayout.hungarian.ty</string>
+		<string>com.datarose.keyboardlayout.hungarian.hungariankbdty</string>
 		<key>TISIntendedLanguage</key>
 		<string>hu</string>
 	</dict>
-	<key>KLInfo_HungarianTYI0</key>
+	<key>KLInfo_HungarianKbdTYI0</key>
 	<dict>
 		<key>TISInputSourceID</key>
-		<string>com.datarose.keyboardlayout.hungarian.ty-i0</string>
+		<string>com.datarose.keyboardlayout.hungarian.hungariankbdtyi0</string>
 		<key>TISIntendedLanguage</key>
 		<string>hu</string>
 	</dict>
