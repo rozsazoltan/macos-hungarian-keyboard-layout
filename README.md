@@ -6,9 +6,10 @@ Qwerty and Qwertz PC-like keyboards with proper mapping for the `0` key on UK an
 
 ## Available layouts
 
-HungarianPro is the default layout. The additions show the adjustments:
+The layouts are listed under the **Hungarian** input source group. Hungarian is the
+default layout; the additions show the adjustments:
 
-- **IO** — `í` and `0` are swapped, to use on US-English keyboards
+- **I0** — `í` and `0` are swapped, to use on US-English keyboards
 - **PC** — layout adapted to the PC Qwertz Hungarian layout
 - **TY** — layout adapted to the PC Qwerty Hungarian layout
 
@@ -23,8 +24,8 @@ sudo cp -r HungarianPro.bundle "/Library/Keyboard Layouts/"
 In System Settings → Keyboard → Input Sources:
 
 1. Click the add button (+).
-2. Choose **Other** in the language list.
-3. Select one of the Hungarian Pro layouts, then click Add.
+2. Choose **Hungarian** in the language list.
+3. Select one of the Hungarian layouts, then click Add.
 
 ## License & acknowledgements
 

@@ -5,14 +5,58 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>English</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.apple.keyboardlayout.unicode</string>
+	<string>hu.rozsazoltan.keyboardlayout.hungarianpro</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
 	<string>HungarianPRO</string>
+	<key>CFBundleShortVersionString</key>
+	<string>3.4</string>
 	<key>CFBundleVersion</key>
 	<string>3.4</string>
 	<key>CSResourcesFileMapped</key>
 	<true/>
+	<key>KLInfo_HungarianPRO</key>
+	<dict>
+		<key>TISInputSourceID</key>
+		<string>hu.rozsazoltan.keyboardlayout.hungarianpro.hungarian</string>
+		<key>TISIntendedLanguage</key>
+		<string>hu</string>
+	</dict>
+	<key>KLInfo_HungarianPROI0</key>
+	<dict>
+		<key>TISInputSourceID</key>
+		<string>hu.rozsazoltan.keyboardlayout.hungarianpro.i0</string>
+		<key>TISIntendedLanguage</key>
+		<string>hu</string>
+	</dict>
+	<key>KLInfo_HungarianPROPC</key>
+	<dict>
+		<key>TISInputSourceID</key>
+		<string>hu.rozsazoltan.keyboardlayout.hungarianpro.pc</string>
+		<key>TISIntendedLanguage</key>
+		<string>hu</string>
+	</dict>
+	<key>KLInfo_HungarianPROPCI0</key>
+	<dict>
+		<key>TISInputSourceID</key>
+		<string>hu.rozsazoltan.keyboardlayout.hungarianpro.pc-i0</string>
+		<key>TISIntendedLanguage</key>
+		<string>hu</string>
+	</dict>
+	<key>KLInfo_HungarianPROTY</key>
+	<dict>
+		<key>TISInputSourceID</key>
+		<string>hu.rozsazoltan.keyboardlayout.hungarianpro.ty</string>
+		<key>TISIntendedLanguage</key>
+		<string>hu</string>
+	</dict>
+	<key>KLInfo_HungarianPROTYI0</key>
+	<dict>
+		<key>TISInputSourceID</key>
+		<string>hu.rozsazoltan.keyboardlayout.hungarianpro.ty-i0</string>
+		<key>TISIntendedLanguage</key>
+		<string>hu</string>
+	</dict>
 </dict>
 </plist>
