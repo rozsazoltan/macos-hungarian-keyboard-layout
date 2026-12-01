@@ -51,10 +51,8 @@ Remove the layout from System Settings → Keyboard → Input Sources, then dele
 bundle:
 
 ```bash
-sudo rm -rf "/Library/Keyboard Layouts/Hungarian.bundle" "/Library/Keyboard Layouts/HungarianPro.bundle"
+sudo rm -rf "/Library/Keyboard Layouts/Hungarian.bundle"
 ```
-
-The second path only exists if an older version of the layouts was installed.
 
 ## License & acknowledgements
 
