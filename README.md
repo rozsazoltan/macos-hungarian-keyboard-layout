@@ -1,5 +1,7 @@
 # Hungarian keyboard layouts for macOS
 
+![macos_hungarian_keyboard](https://github.com/user-attachments/assets/f584d998-6305-4aa5-927e-2f1cd9223a53)
+
 This is a fork of [gaborsomogyi/hungarian-keyboard-mac](https://github.com/gaborsomogyi/hungarian-keyboard-mac) with only a few small changes.
 
 Qwerty and Qwertz PC-like keyboards with proper mapping for the `0` key on UK and US-based keyboards.
