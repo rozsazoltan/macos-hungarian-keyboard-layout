@@ -27,8 +27,9 @@ Or install with a single command (needs only `curl`, no git):
 bash <(curl -fsSL https://raw.githubusercontent.com/rozsazoltan/macos-hungarian-keyboard-layout/master/scripts/install.sh)
 ```
 
-The script downloads the repository archive into a temporary directory, copies
-`Hungarian.bundle` to `/Library/Keyboard Layouts/`, then deletes the download.
+The script downloads the repository archive into a temporary directory, replaces
+`Hungarian.bundle` in `/Library/Keyboard Layouts/`, restarts the input source
+agent, then deletes the download.
 
 Or clone the repository into a temporary directory and install from the clone:
 
@@ -37,6 +38,7 @@ tmp="$(mktemp -d)"
 git clone --depth 1 https://github.com/rozsazoltan/macos-hungarian-keyboard-layout.git "$tmp"
 sudo cp -R "$tmp/Hungarian.bundle" "/Library/Keyboard Layouts/"
 rm -rf "$tmp"
+sudo killall -HUP TextInputMenuAgent
 ```
 
 Then open System Settings → Keyboard → Input Sources:
@@ -45,6 +47,13 @@ Then open System Settings → Keyboard → Input Sources:
 2. Choose **Hungarian** in the language list.
 3. Select one of the Hungarian layouts, then click Add.
 
+Log out and back in if a layout does not appear.
+
+## Updating
+
+Run the install command again. It replaces the bundle and restarts the input source
+agent, so the layout does not have to be removed from Input Sources first.
+
 ## Uninstall
 
 Remove the layout from System Settings → Keyboard → Input Sources, then delete the
@@ -52,6 +61,7 @@ bundle:
 
 ```bash
 sudo rm -rf "/Library/Keyboard Layouts/Hungarian.bundle"
+sudo killall -HUP TextInputMenuAgent
 ```
 
 ## License & acknowledgements
