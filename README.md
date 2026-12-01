@@ -15,20 +15,19 @@ default layout; the additions show the adjustments:
 
 ## Usage
 
-Copy the `Hungarian.bundle` folder to `/Library/Keyboard Layouts/`:
+Install with a single command:
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/rozsazoltan/macos-hungarian-keyboard-layout/master/scripts/install.sh)
+```
+
+The script clones the repository into a temporary directory, copies
+`Hungarian.bundle` to `/Library/Keyboard Layouts/`, then deletes the clone.
+
+Or copy the bundle manually:
 
 ```bash
 sudo cp -R Hungarian.bundle "/Library/Keyboard Layouts/"
-```
-
-Or clone the repository into a temporary directory, install from there, and remove
-the clone afterwards:
-
-```bash
-tmp="$(mktemp -d)"
-git clone --depth 1 https://github.com/rozsazoltan/macos-hungarian-keyboard-layout.git "$tmp"
-sudo cp -R "$tmp/Hungarian.bundle" "/Library/Keyboard Layouts/"
-rm -rf "$tmp"
 ```
 
 Then open System Settings → Keyboard → Input Sources:
