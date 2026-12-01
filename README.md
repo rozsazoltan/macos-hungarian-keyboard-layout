@@ -1,25 +1,33 @@
-﻿## Hungarian keyboard layouts for MacOS
-Qwerty and Qwertz PC-like keyboards with proper mapping for 0 key for UK and US-based keyboards
+﻿# Hungarian keyboard layouts for macOS
 
-### Available layouts
+This is a fork of [gaborsomogyi/hungarian-keyboard-mac](https://github.com/gaborsomogyi/hungarian-keyboard-mac) with only a few small changes.
 
-HungarianPro is the default layout, the additions show the adjustments
-- IO - í and 0 are swapped - to use on US-English keyboards
-- PC - layout is adapted to PC Qwertz Hungarian layout
-- TY - layout is adapted to PC Qwerty Hungarian layout
+Qwerty and Qwertz PC-like keyboards with proper mapping for the `0` key on UK and US-based keyboards.
 
-### Usage
+## Available layouts
 
-Copy the HungarianPro.bundle folder to /Library/Keyboard Layouts/ 
-```
+HungarianPro is the default layout. The additions show the adjustments:
+
+- **IO** — `í` and `0` are swapped, to use on US-English keyboards
+- **PC** — layout adapted to the PC Qwertz Hungarian layout
+- **TY** — layout adapted to the PC Qwerty Hungarian layout
+
+## Usage
+
+Copy the `HungarianPro.bundle` folder to `/Library/Keyboard Layouts/`:
+
+```bash
 sudo cp -r HungarianPro.bundle "/Library/Keyboard Layouts/"
 ```
 
-In System Preferences -> Keyboard -> Input sources
-- click on add new input source (+ icon on the bottom left)
-- in the browse language list, choose 'Other'
-- on the right side, the Hungarian Pro keyboards should appear
-- choosing one and clicking Add adds it to the available keyboard layouts list
+In System Settings → Keyboard → Input Sources:
 
+1. Click the add button (+).
+2. Choose **Other** in the language list.
+3. Select one of the Hungarian Pro layouts, then click Add.
 
-(c) originally created by Bachman - found on http://beszeljukmac.com/index.php/forums/viewthread/42122/
+## License & acknowledgements
+
+Released under the [MIT License](LICENSE).
+
+Thanks to [gaborsomogyi/hungarian-keyboard-mac](https://github.com/gaborsomogyi/hungarian-keyboard-mac) for the original work, and to Bachman for originally creating the layout on [beszeljukmac.com](http://beszeljukmac.com/index.php/forums/viewthread/42122/).
