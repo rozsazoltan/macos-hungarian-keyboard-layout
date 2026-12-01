@@ -45,6 +45,17 @@ Then open System Settings → Keyboard → Input Sources:
 2. Choose **Hungarian** in the language list.
 3. Select one of the Hungarian layouts, then click Add.
 
+## Uninstall
+
+Remove the layout from System Settings → Keyboard → Input Sources, then delete the
+bundle:
+
+```bash
+sudo rm -rf "/Library/Keyboard Layouts/Hungarian.bundle" "/Library/Keyboard Layouts/HungarianPro.bundle"
+```
+
+The second path only exists if an older version of the layouts was installed.
+
 ## License & acknowledgements
 
 Released under the [MIT License](LICENSE).
