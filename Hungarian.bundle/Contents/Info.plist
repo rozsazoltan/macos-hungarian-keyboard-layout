@@ -5,56 +5,56 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>English</string>
 	<key>CFBundleIdentifier</key>
-	<string>hu.rozsazoltan.keyboardlayout.hungarianpro</string>
+	<string>com.datarose.keyboardlayout.hungarian</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>HungarianPRO</string>
+	<string>Hungarian</string>
 	<key>CFBundleShortVersionString</key>
 	<string>3.4</string>
 	<key>CFBundleVersion</key>
 	<string>3.4</string>
 	<key>CSResourcesFileMapped</key>
 	<true/>
-	<key>KLInfo_HungarianPRO</key>
+	<key>KLInfo_Hungarian</key>
 	<dict>
 		<key>TISInputSourceID</key>
-		<string>hu.rozsazoltan.keyboardlayout.hungarianpro.hungarian</string>
+		<string>com.datarose.keyboardlayout.hungarian.default</string>
 		<key>TISIntendedLanguage</key>
 		<string>hu</string>
 	</dict>
-	<key>KLInfo_HungarianPROI0</key>
+	<key>KLInfo_HungarianI0</key>
 	<dict>
 		<key>TISInputSourceID</key>
-		<string>hu.rozsazoltan.keyboardlayout.hungarianpro.i0</string>
+		<string>com.datarose.keyboardlayout.hungarian.i0</string>
 		<key>TISIntendedLanguage</key>
 		<string>hu</string>
 	</dict>
-	<key>KLInfo_HungarianPROPC</key>
+	<key>KLInfo_HungarianPC</key>
 	<dict>
 		<key>TISInputSourceID</key>
-		<string>hu.rozsazoltan.keyboardlayout.hungarianpro.pc</string>
+		<string>com.datarose.keyboardlayout.hungarian.pc</string>
 		<key>TISIntendedLanguage</key>
 		<string>hu</string>
 	</dict>
-	<key>KLInfo_HungarianPROPCI0</key>
+	<key>KLInfo_HungarianPCI0</key>
 	<dict>
 		<key>TISInputSourceID</key>
-		<string>hu.rozsazoltan.keyboardlayout.hungarianpro.pc-i0</string>
+		<string>com.datarose.keyboardlayout.hungarian.pc-i0</string>
 		<key>TISIntendedLanguage</key>
 		<string>hu</string>
 	</dict>
-	<key>KLInfo_HungarianPROTY</key>
+	<key>KLInfo_HungarianTY</key>
 	<dict>
 		<key>TISInputSourceID</key>
-		<string>hu.rozsazoltan.keyboardlayout.hungarianpro.ty</string>
+		<string>com.datarose.keyboardlayout.hungarian.ty</string>
 		<key>TISIntendedLanguage</key>
 		<string>hu</string>
 	</dict>
-	<key>KLInfo_HungarianPROTYI0</key>
+	<key>KLInfo_HungarianTYI0</key>
 	<dict>
 		<key>TISInputSourceID</key>
-		<string>hu.rozsazoltan.keyboardlayout.hungarianpro.ty-i0</string>
+		<string>com.datarose.keyboardlayout.hungarian.ty-i0</string>
 		<key>TISIntendedLanguage</key>
 		<string>hu</string>
 	</dict>

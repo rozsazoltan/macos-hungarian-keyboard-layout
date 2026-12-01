@@ -1,4 +1,4 @@
-﻿# Hungarian keyboard layouts for macOS
+# Hungarian keyboard layouts for macOS
 
 This is a fork of [gaborsomogyi/hungarian-keyboard-mac](https://github.com/gaborsomogyi/hungarian-keyboard-mac) with only a few small changes.
 
@@ -15,10 +15,10 @@ default layout; the additions show the adjustments:
 
 ## Usage
 
-Copy the `HungarianPro.bundle` folder to `/Library/Keyboard Layouts/`:
+Copy the `Hungarian.bundle` folder to `/Library/Keyboard Layouts/`:
 
 ```bash
-sudo cp -r HungarianPro.bundle "/Library/Keyboard Layouts/"
+sudo cp -r Hungarian.bundle "/Library/Keyboard Layouts/"
 ```
 
 In System Settings → Keyboard → Input Sources:
